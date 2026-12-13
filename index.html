@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sınav Kalıp Pro — Ehliyet, YKS, KPSS, SRC</title>
+  <meta name="description" content="Ehliyet, YKS, KPSS ve SRC sınavlarında en sık çıkan soru kalıpları tek uygulamada. Açıklamalı sorular, hızlı test ve yanlış tekrarı.">
+  <meta name="theme-color" content="#0a1220">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Sınav Kalıp">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="stylesheet" href="css/style.css?v=2.0.2">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"></div>
+
+  <div class="app" id="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-row">
+          <h1>Sınav Kalıp <span class="pro">Pro</span></h1>
+          <span class="ver" id="versionBadge">v2.0</span>
+        </div>
+        <p class="tagline">Sık Çıkan Sınav Kalıpları • Ehliyet, YKS, KPSS, SRC</p>
+      </div>
+      <div class="score-pill" id="scorePill" aria-live="polite">
+        <span class="ok"><b>0</b> Doğru</span>
+        <span class="sep">/</span>
+        <span class="err"><b>0</b> Yanlış</span>
+      </div>
+    </header>
+
+    <nav class="cats" id="cats" aria-label="Sınav kategorileri"></nav>
+
+    <div class="controls">
+      <div class="modes" id="modes" role="tablist" aria-label="Çalışma modu"></div>
+      <button class="reset" id="resetBtn" type="button">Sıfırla</button>
+    </div>
+
+    <section class="progress-card" id="progressCard" aria-label="İlerleme"></section>
+
+    <main id="content"></main>
+
+    <footer class="foot">
+      <p id="disclaimer">Bu uygulama bağımsız bir hazırlık aracıdır, resmi kurumlarla bağlantısı yoktur.</p>
+      <p class="foot-meta"><span id="poolInfo">76 soru</span> · Güncelleme: <span id="updatedInfo">Aralık 2026</span> · Özgün sorular · <a href="privacy-policy.html">Gizlilik</a></p>
+    </footer>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="sheet-icon">!</div>
+      <h3 id="modalTitle">İlerlemeyi sıfırla</h3>
+      <p id="modalText">Tüm doğru/yanlış kayıtların ve ilerlemen silinecek. Bu işlem geri alınamaz.</p>
+      <div class="sheet-actions">
+        <button class="btn btn-ghost" type="button" data-close>Vazgeç</button>
+        <button class="btn btn-danger" type="button" id="confirmReset">Evet, sıfırla</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/data/ehliyet.js"></script>
+  <script src="js/data/kpss.js"></script>
+  <script src="js/data/yks.js"></script>
+  <script src="js/data/src.js"></script>
+  <script src="js/app.js?v=2.0.2"></script>
+  <script>
+    if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register("sw.js").catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
