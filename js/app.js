@@ -16,7 +16,10 @@
     car: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.2 15.5h17.6v-2.2c0-.7-.4-1.3-1-1.7l-1.8-1-1.4-2.2c-.4-.6-1.1-1-1.8-1H9.4c-.7 0-1.4.4-1.8 1L6.2 10.6l-1.8 1c-.6.4-1 1-1 1.7v2.2Z"/><circle cx="7.3" cy="15.7" r="1.8"/><circle cx="16.7" cy="15.7" r="1.8"/><path d="M9.1 15.5h5.8"/></svg>',
     cap: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.8 9.6 12 5l9.2 4.6L12 14.2 2.8 9.6Z"/><path d="M6.5 11.7v3.7c0 .7.5 1.3 1.2 1.6 1.2.6 2.7.9 4.3.9s3.1-.3 4.3-.9c.7-.3 1.2-.9 1.2-1.6v-3.7"/><path d="M21.2 9.8v4.7"/></svg>',
     bank: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 9.6 12 4.2l8.5 5.4"/><path d="M5.6 10.7v6.8M9.9 10.7v6.8M14.1 10.7v6.8M18.4 10.7v6.8"/><path d="M3.4 19.6h17.2"/></svg>',
-    truck: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.6 16.4h11.6V7.6H5.9c-.6 0-1.2.3-1.6.9l-1.7 2.8v5.1Z"/><path d="M14.2 9.6h3.3c.5 0 .9.2 1.2.6l2.5 3.3c.2.3.3.5.3.8v2.1h-7.3"/><circle cx="6.9" cy="16.4" r="1.7"/><circle cx="17.1" cy="16.4" r="1.7"/></svg>'
+    truck: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.6 16.4h11.6V7.6H5.9c-.6 0-1.2.3-1.6.9l-1.7 2.8v5.1Z"/><path d="M14.2 9.6h3.3c.5 0 .9.2 1.2.6l2.5 3.3c.2.3.3.5.3.8v2.1h-7.3"/><circle cx="6.9" cy="16.4" r="1.7"/><circle cx="17.1" cy="16.4" r="1.7"/></svg>',
+    globe: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.6"/><path d="M3.6 12h16.8"/><path d="M12 3.4c2.4 2.4 3.6 5.4 3.6 8.6s-1.2 6.2-3.6 8.6c-2.4-2.4-3.6-5.4-3.6-8.6S9.6 5.8 12 3.4Z"/></svg>',
+    book: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.4C10.4 5.1 8.4 4.4 5.6 4.4c-.8 0-1.5.1-2.1.3v13.8c.6-.2 1.3-.3 2.1-.3 2.8 0 4.8.7 6.4 2 1.6-1.3 3.6-2 6.4-2 .8 0 1.5.1 2.1.3V4.7c-.6-.2-1.3-.3-2.1-.3-2.8 0-4.8.7-6.4 2Z"/><path d="M12 6.4v13.8"/></svg>',
+    shield: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.3 5.2 6v6.1c0 4.2 2.8 7.4 6.8 8.5 4-1.1 6.8-4.3 6.8-8.5V6L12 3.3Z"/><path d="m9.1 12.1 2 2 3.9-4"/></svg>'
   };
   var MARK_OK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>';
   var MARK_NO = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg>';
@@ -24,6 +27,7 @@
   var el = {
     app: document.getElementById("app"),
     cats: document.getElementById("cats"),
+    tracks: document.getElementById("tracks"),
     modes: document.getElementById("modes"),
     reset: document.getElementById("resetBtn"),
     progress: document.getElementById("progressCard"),
@@ -38,14 +42,27 @@
 
   var progress = loadProgress();
   var pref = loadPref();
-  var state = { cat: pref.cat, mode: "all", idx: 0, deck: [], session: null, finished: false };
+  var state = { cat: pref.cat, mode: "all", track: null, idx: 0, deck: [], session: null, finished: false };
 
   if (!catById(state.cat)) state.cat = "all";
   if (!CATS.length) return;
+  state.track = validTrack(state.cat, pref.tracks[state.cat]);
 
   function catById(id) {
     for (var i = 0; i < CAT_LIST.length; i++) if (CAT_LIST[i].id === id) return CAT_LIST[i];
     return null;
+  }
+  function catTracks(id) {
+    var c = catById(id);
+    return c && c.tracks ? c.tracks : [];
+  }
+  function trackById(catId, trackId) {
+    var list = catTracks(catId);
+    for (var i = 0; i < list.length; i++) if (list[i].id === trackId) return list[i];
+    return null;
+  }
+  function validTrack(catId, trackId) {
+    return trackId && trackById(catId, trackId) ? trackId : null;
   }
   function catColor(id) {
     var c = catById(id);
@@ -81,9 +98,10 @@
     try {
       var raw = localStorage.getItem(PREF_KEY);
       var parsed = raw ? JSON.parse(raw) : null;
-      return { cat: parsed && parsed.cat ? parsed.cat : "all" };
+      var tracks = parsed && parsed.tracks && typeof parsed.tracks === "object" ? parsed.tracks : {};
+      return { cat: parsed && parsed.cat ? parsed.cat : "all", tracks: tracks };
     } catch (e) {
-      return { cat: "all" };
+      return { cat: "all", tracks: {} };
     }
   }
   function saveProgress() {
@@ -97,8 +115,11 @@
   }
 
   function pool() {
-    if (state.cat === "all") return QUESTIONS.slice();
-    return QUESTIONS.filter(function (q) { return q.cat === state.cat; });
+    var list = state.cat === "all" ? QUESTIONS.slice() : QUESTIONS.filter(function (q) { return q.cat === state.cat; });
+    if (state.track) {
+      list = list.filter(function (q) { return (q.track || []).indexOf(state.track) !== -1; });
+    }
+    return list;
   }
   function wrongList() {
     return pool().filter(function (q) {
@@ -153,6 +174,19 @@
     if (!catById(id) || id === state.cat) return;
     state.cat = id;
     pref.cat = id;
+    state.track = validTrack(id, pref.tracks[id]);
+    savePref();
+    rebuild();
+    renderAll(true);
+    vibrate(4);
+  }
+  function setTrack(id) {
+    var track = id || null;
+    if (track && !trackById(state.cat, track)) return;
+    if (track === state.track) return;
+    state.track = track;
+    if (track) pref.tracks[state.cat] = track;
+    else delete pref.tracks[state.cat];
     savePref();
     rebuild();
     renderAll(true);
@@ -287,6 +321,21 @@
     });
   }
 
+  function renderTracks() {
+    var tracks = catTracks(state.cat);
+    if (!tracks.length) {
+      el.tracks.innerHTML = "";
+      el.tracks.hidden = true;
+      return;
+    }
+    el.tracks.hidden = false;
+    var items = [{ id: "", name: "Tümü" }].concat(tracks);
+    el.tracks.innerHTML = items.map(function (t) {
+      var active = t.id ? state.track === t.id : !state.track;
+      return '<button class="track' + (active ? " active" : "") + '" type="button" data-track="' + t.id + '" aria-pressed="' + active + '">' + esc(t.name) + "</button>";
+    }).join("");
+  }
+
   function renderModes() {
     var wc = wrongList().length;
     el.modes.innerHTML =
@@ -300,6 +349,10 @@
     var solved = solvedCount();
     var pct = total ? Math.round((solved / total) * 100) : 0;
     var label = state.cat === "all" ? "Tüm Sınavlar" : (catById(state.cat) || {}).name;
+    if (state.track) {
+      var tr = trackById(state.cat, state.track);
+      if (tr) label += " · " + tr.name;
+    }
     if (state.mode === "quick") label = "Hızlı Test";
     if (state.mode === "wrong") label = "Yanlış Tekrarı";
     el.progress.innerHTML =
@@ -427,6 +480,7 @@
   function renderAll(animate) {
     renderHeader();
     updateCats();
+    renderTracks();
     renderModes();
     renderProgress();
     renderCard(animate);
@@ -473,6 +527,10 @@
   el.cats.addEventListener("click", function (e) {
     var btn = e.target.closest(".cat");
     if (btn) setCategory(btn.getAttribute("data-cat"));
+  });
+  el.tracks.addEventListener("click", function (e) {
+    var btn = e.target.closest(".track");
+    if (btn) setTrack(btn.getAttribute("data-track"));
   });
   el.modes.addEventListener("click", function (e) {
     var btn = e.target.closest(".mode");

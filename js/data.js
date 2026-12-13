@@ -3,16 +3,40 @@
 window.SINAV_DATA = {
   meta: {
     name: "Sınav Kalıp Pro",
-    version: "2.1",
+    version: "2.2",
     updated: "Aralık 2026",
     examWindow: "2022–2025",
     disclaimer: "Bu uygulama bağımsız bir hazırlık aracıdır, resmi kurumlarla bağlantısı yoktur."
   },
   categories: [
     { id: "ehliyet", name: "Ehliyet", color: "#3b82f6", icon: "car" },
-    { id: "yks",     name: "YKS",     color: "#22b573", icon: "cap" },
-    { id: "kpss",    name: "KPSS",    color: "#e84a4f", icon: "bank" },
-    { id: "src",     name: "SRC",     color: "#a855f7", icon: "truck" }
+    {
+      id: "yks", name: "YKS", color: "#22b573", icon: "cap",
+      tracks: [
+        { id: "tyt", name: "TYT" },
+        { id: "ayt", name: "AYT" }
+      ]
+    },
+    {
+      id: "kpss", name: "KPSS", color: "#e84a4f", icon: "bank",
+      tracks: [
+        { id: "lisans", name: "Lisans" },
+        { id: "onlisans", name: "Ön Lisans" },
+        { id: "ortaogretim", name: "Ortaöğretim" },
+        { id: "ekpss", name: "EKPSS (Engelli)" }
+      ]
+    },
+    { id: "src",     name: "SRC",     color: "#a855f7", icon: "truck" },
+    {
+      id: "yabanci", name: "Yabancı Dil", color: "#38bdf8", icon: "globe",
+      tracks: [
+        { id: "yds", name: "YDS" },
+        { id: "ydt", name: "YDT" },
+        { id: "yokdil", name: "YÖKDİL" }
+      ]
+    },
+    { id: "lgs",     name: "LGS",     color: "#f97316", icon: "book" },
+    { id: "hijyen",  name: "Hijyen",  color: "#2dd4bf", icon: "shield" }
   ],
   questions: []
 };
