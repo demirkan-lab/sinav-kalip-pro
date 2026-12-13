@@ -1,8 +1,8 @@
-﻿var CACHE = "sinav-kalip-v2.2.1";
+﻿var CACHE = "sinav-kalip-v2.2.2";
 var ASSETS = [
   "./",
   "./index.html",
-  "./css/style.css?v=2.2.1",
+  "./css/style.css?v=2.2.2",
   "./js/data.js",
   "./js/data/ehliyet.js",
   "./js/data/kpss.js",
@@ -40,6 +40,18 @@ self.addEventListener("activate", function (event) {
 
 self.addEventListener("fetch", function (event) {
   if (event.request.method !== "GET") return;
+  if (event.request.mode === "navigate") {
+    event.respondWith(
+      fetch(event.request).then(function (response) {
+        var copy = response.clone();
+        caches.open(CACHE).then(function (cache) { cache.put("./index.html", copy); });
+        return response;
+      }).catch(function () {
+        return caches.match("./index.html");
+      })
+    );
+    return;
+  }
   event.respondWith(
     caches.match(event.request, { ignoreSearch: true }).then(function (cached) {
       if (cached) return cached;
@@ -48,7 +60,6 @@ self.addEventListener("fetch", function (event) {
         caches.open(CACHE).then(function (cache) { cache.put(event.request, copy); });
         return response;
       }).catch(function () {
-        if (event.request.mode === "navigate") return caches.match("./index.html");
         return new Response("", { status: 503, statusText: "Offline" });
       });
     })
