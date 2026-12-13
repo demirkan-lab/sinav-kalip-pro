@@ -24,7 +24,8 @@
   "screenshots": [
     { "src": "screenshots/01-ana-ekran.png", "sizes": "1080x1920", "type": "image/png", "form_factor": "narrow", "label": "Ana ekran: kategori seçimi ve soru çözümü" },
     { "src": "screenshots/02-aciklamali-cozum.png", "sizes": "1080x1920", "type": "image/png", "form_factor": "narrow", "label": "Açıklamalı çözüm ve Sınav Notu" },
-    { "src": "screenshots/03-hizli-test.png", "sizes": "1080x1920", "type": "image/png", "form_factor": "narrow", "label": "10'lu Hızlı Test sonuç ekranı" }
+    { "src": "screenshots/03-hizli-test.png", "sizes": "1080x1920", "type": "image/png", "form_factor": "narrow", "label": "10'lu Hızlı Test sonuç ekranı" },
+    { "src": "screenshots/04-kpss-filtre.png", "sizes": "1080x1920", "type": "image/png", "form_factor": "narrow", "label": "KPSS ve YKS sınav türü filtreleri" }
   ],
   "related_applications": [
     {
