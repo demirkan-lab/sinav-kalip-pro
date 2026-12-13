@@ -252,6 +252,17 @@ body::before {
 }
 .progress-top b { color: #fff; font-weight: 800; }
 .progress-top .cat-name { color: #fff; font-weight: 800; }
+.progress-top .window-chip {
+  padding: 3px 8px;
+  border-radius: 99px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.3px;
+  color: #8fe0b4;
+  background: rgba(47, 191, 113, 0.12);
+  border: 1px solid rgba(47, 191, 113, 0.32);
+  white-space: nowrap;
+}
 .bar-row { display: flex; align-items: center; gap: 10px; }
 .bar {
   position: relative;
@@ -311,6 +322,12 @@ body::before {
   color: #ffe2a3;
   background: rgba(245, 178, 62, 0.12);
   border-color: rgba(245, 178, 62, 0.36);
+}
+.tag.yil {
+  color: #8fe0b4;
+  background: rgba(47, 191, 113, 0.12);
+  border-color: rgba(47, 191, 113, 0.34);
+  font-weight: 700;
 }
 .qmeta {
   display: flex;

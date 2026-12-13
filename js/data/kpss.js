@@ -138,5 +138,145 @@
     options: ["Tevhid-i Tedrisat Kanunu", "Medeni Kanun", "Teşkilat-ı Esasiye", "Türk Ceza Kanunu"], answer: 0,
     explain: "3 Mart 1924'te kabul edilen Tevhid-i Tedrisat Kanunu ile tüm eğitim kurumları Millî Eğitim Bakanlığına bağlandı ve eğitimde birlik sağlandı.",
     tip: "Tevhid-i Tedrisat = 3 Mart 1924 eğitim birliği."
+  },
+  {
+    id: "kp-21", cat: "kpss", topic: "Türkçe", pattern: "de/da Yazımı", level: "Kolay",
+    q: "Aşağıdaki cümlelerin hangisinde bağlaç olan “de” yanlış yazılmıştır?",
+    options: ["Sende geleceksin.", "Okulda kimse kalmadı.", "Kitabı masada unutmuş.", "Bu akşam evdeyim."], answer: 0,
+    explain: "Burada anlam “senin de” olduğu için bağlaç olan “de” ayrı yazılmalıdır: “Sen de geleceksin.” Bitişik “sende” ise “sen” zamirinin bulunma hâlidir.",
+    tip: "Bağlaç de/da ayrı; hâl eki -de/-da bitişik."
+  },
+  {
+    id: "kp-22", cat: "kpss", topic: "Türkçe", pattern: "Noktalama", level: "Orta",
+    q: "Aşağıdaki cümlelerin hangisinde noktalama işareti yanlış kullanılmıştır?",
+    options: ["Ali, bugün okula gelmedi.", "Ne zaman geleceksin?", "Eyvah, geç kaldık!", "Kitap; defter ve kalem aldım."], answer: 3,
+    explain: "Virgülle ayrılması gereken sıralı unsurlar arasında noktalı virgül kullanılmaz. Cümle “Kitap, defter ve kalem aldım.” biçiminde yazılmalıdır.",
+    tip: "Sıralı ögelerde virgül; noktalı virgül değil."
+  },
+  {
+    id: "kp-23", cat: "kpss", topic: "Türkçe", pattern: "Anlatım Bozukluğu", level: "Orta",
+    q: "Aşağıdaki cümlelerin hangisinde gereksiz sözcük kullanımından kaynaklanan anlatım bozukluğu vardır?",
+    options: ["Toplantı saat onda başladı.", "Yaklaşık iki saat kadar bekledik.", "Öğrenciler bahçede oynuyor.", "Hava bugün çok sıcak."], answer: 1,
+    explain: "“Yaklaşık” ve “kadar” aynı anlamı verir; ikisinin birlikte kullanılması gereksiz sözcük tekrarı oluşturur. “Yaklaşık iki saat bekledik.” denmelidir.",
+    tip: "Yaklaşık + kadar = gereksiz tekrar."
+  },
+  {
+    id: "kp-24", cat: "kpss", topic: "Türkçe", pattern: "Mecaz Anlam", level: "Kolay",
+    q: "Aşağıdaki cümlelerin hangisinde mecazlı bir söyleyiş vardır?",
+    options: ["Yolun kenarında yaşlı bir çınar vardı.", "Kitabı rafa kaldırdı.", "Sözleri yüreğime su serpti.", "Kahvaltıda peynir ve zeytin vardı."], answer: 2,
+    explain: "“Yüreğine su serpmek”, gerçek anlamda su dökmek değil; rahatlatmak, ferahlatmak anlamında kullanılan bir mecazdır.",
+    tip: "Mecaz: sözcük gerçek anlamı dışında kullanılır."
+  },
+  {
+    id: "kp-25", cat: "kpss", topic: "Matematik", pattern: "Yüzde Artışı", level: "Kolay",
+    q: "Fiyatı 400 TL olan bir ürüne %15 zam yapılırsa yeni fiyat kaç TL olur?",
+    options: ["460", "440", "450", "480"], answer: 0,
+    explain: "400 TL'nin %15'i 60 TL'dir. Yeni fiyat 400 + 60 = 460 TL olur. Kısa yol: 400 × 1,15 = 460.",
+    tip: "%15 zam = fiyat × 1,15."
+  },
+  {
+    id: "kp-26", cat: "kpss", topic: "Matematik", pattern: "Ters Orantı", level: "Orta",
+    q: "3 işçi bir işi 8 günde bitiriyorsa, aynı hızla çalışan 6 işçi aynı işi kaç günde bitirir?",
+    options: ["2", "4", "6", "12"], answer: 1,
+    explain: "İşçi sayısı iki katına çıkarsa aynı iş yarı sürede biter. 8 ÷ 2 = 4 gün. Ters orantı: 3 × 8 = 6 × x eşitliğinden x = 4.",
+    tip: "İşçi ↑ ise süre ↓ (ters orantı)."
+  },
+  {
+    id: "kp-27", cat: "kpss", topic: "Matematik", pattern: "Havuz Problemi", level: "Kolay",
+    q: "Bir musluk boş bir havuzu 6 saatte dolduruyor. Aynı musluk 2 saatte havuzun kaçta kaçını doldurur?",
+    options: ["1/6", "1/4", "1/3", "1/2"], answer: 2,
+    explain: "Musluk 1 saatte havuzun 1/6'sını doldurur. 2 saatte 2 × 1/6 = 2/6 = 1/3'ünü doldurur.",
+    tip: "Birim zamandaki işi bul, süreyle çarp."
+  },
+  {
+    id: "kp-28", cat: "kpss", topic: "Matematik", pattern: "Yaş Problemi", level: "Kolay",
+    q: "Bir babanın yaşı, oğlunun yaşının 3 katıdır. Oğlu 12 yaşında ise baba kaç yaşındadır?",
+    options: ["24", "30", "42", "36"], answer: 3,
+    explain: "Babanın yaşı 3 × 12 = 36'dır. Yaş problemlerinde “katı” ifadesi çarpma ile çözülür.",
+    tip: "3 katı = 3 ile çarp."
+  },
+  {
+    id: "kp-29", cat: "kpss", topic: "Matematik", pattern: "Aritmetik Ortalama", level: "Kolay",
+    q: "Dört sayının aritmetik ortalaması 15'tir. Bu sayıların toplamı kaçtır?",
+    options: ["60", "45", "55", "75"], answer: 0,
+    explain: "Aritmetik ortalama, sayıların toplamının sayı adedine bölümüdür. Toplam = 15 × 4 = 60'tır.",
+    tip: "Toplam = ortalama × terim sayısı."
+  },
+  {
+    id: "kp-30", cat: "kpss", topic: "Tarih", pattern: "Erzurum Kongresi", level: "Orta",
+    q: "Erzurum Kongresi (1919) ile ilgili aşağıdakilerden hangisi doğrudur?",
+    options: ["Saltanatın kaldırılması kararlaştırıldı", "Milli sınırlar içinde vatanın bütünlüğü ilkesi kabul edildi", "TBMM'nin açılması kararlaştırıldı", "Lozan görüşmeleri başlatıldı"], answer: 1,
+    explain: "Erzurum Kongresi'nde “Milli sınırlar içinde vatan bir bütündür, bölünemez.” kararı alınmış; manda ve himaye reddedilmiştir.",
+    tip: "Erzurum = milli sınırlar + manda/himaye reddi."
+  },
+  {
+    id: "kp-31", cat: "kpss", topic: "Tarih", pattern: "Mudanya Ateşkesi", level: "Orta",
+    q: "Mudanya Ateşkes Antlaşması (1922) hangi gelişmenin ardından imzalanmıştır?",
+    options: ["Sakarya Savaşı", "Çanakkale Savaşı", "Büyük Taarruz ve Başkomutanlık Meydan Muharebesi", "Birinci Dünya Savaşı'nın başlaması"], answer: 2,
+    explain: "Büyük Taarruz'un kazanılması ve İzmir'in kurtarılmasından sonra 11 Ekim 1922'de Mudanya Ateşkes Antlaşması imzalanmıştır.",
+    tip: "Büyük Taarruz → Mudanya Ateşkesi."
+  },
+  {
+    id: "kp-32", cat: "kpss", topic: "Tarih", pattern: "Halifeliğin Kaldırılması", level: "Kolay",
+    q: "Halifelik hangi yıl kaldırılmıştır?",
+    options: ["1922", "1923", "1926", "1924"], answer: 3,
+    explain: "Halifelik 3 Mart 1924'te kaldırılmıştır. Aynı gün Tevhid-i Tedrisat Kanunu kabul edilmiş ve Diyanet İşleri Başkanlığı kurulmuştur.",
+    tip: "3 Mart 1924: halifelik + eğitim birliği."
+  },
+  {
+    id: "kp-33", cat: "kpss", topic: "İnkılaplar", pattern: "Laiklik", level: "Orta",
+    q: "Tekke, zaviye ve türbelerin kapatılması hangi ilke ile doğrudan ilgilidir?",
+    options: ["Laiklik", "Cumhuriyetçilik", "Milliyetçilik", "Devletçilik"], answer: 0,
+    explain: "Tekke, zaviye ve türbelerin 1925'te kapatılması, dinin toplumsal ve devlet işlerinden ayrılmasını amaçlayan laiklik ilkesiyle ilgilidir.",
+    tip: "Dinî kurumların düzenlenmesi = laiklik."
+  },
+  {
+    id: "kp-34", cat: "kpss", topic: "Coğrafya", pattern: "Adalar", level: "Orta",
+    q: "Türkiye'nin yüzölçümü bakımından en büyük adası hangisidir?",
+    options: ["Marmara Adası", "Gökçeada", "Bozcaada", "Avşa Adası"], answer: 1,
+    explain: "Gökçeada (İmroz), Türkiye'nin en büyük adasıdır. Çanakkale iline bağlıdır ve Ege Denizi'nde yer alır.",
+    tip: "En büyük ada = Gökçeada."
+  },
+  {
+    id: "kp-35", cat: "kpss", topic: "Coğrafya", pattern: "Karadeniz İklimi", level: "Kolay",
+    q: "Karadeniz ikliminin en belirgin özelliği aşağıdakilerden hangisidir?",
+    options: ["Yazların çok kurak geçmesi", "Kışların çok ılık geçmesi", "Her mevsim yağışlı olması", "Yıllık yağışın çok az olması"], answer: 2,
+    explain: "Karadeniz iklimi, her mevsim yağışlı ve nemli olmasıyla belirginleşir. Yazlar serin, kışlar ılıman geçer; yağış yıl boyunca görülür.",
+    tip: "Karadeniz = her mevsim yağış."
+  },
+  {
+    id: "kp-36", cat: "kpss", topic: "Coğrafya", pattern: "Tarım", level: "Orta",
+    q: "Çukurova'da pamuk, turunçgil ve mısır üretiminin yaygın olmasının temel nedeni nedir?",
+    options: ["Yükseltinin fazla olması", "Yağışın yıl boyunca çok fazla olması", "Tarımın yalnızca sulamayla yapılması", "Verimli topraklar ve elverişli iklim"], answer: 3,
+    explain: "Çukurova'da verimli alüvyal topraklar, sıcak iklim ve sulama imkânları pamuk, turunçgil ve mısır gibi ürünlerin yaygın üretilmesini sağlar.",
+    tip: "Çukurova = verimli toprak + sıcak iklim."
+  },
+  {
+    id: "kp-37", cat: "kpss", topic: "Vatandaşlık", pattern: "İdari Yargı", level: "Orta",
+    q: "İdari yargı alanında en yüksek mahkeme hangisidir?",
+    options: ["Danıştay", "Yargıtay", "Anayasa Mahkemesi", "Sayıştay"], answer: 0,
+    explain: "İdari yargının en yüksek mahkemesi Danıştay'dır. Yargıtay adli yargının, Anayasa Mahkemesi ise anayasal denetimin en yüksek organıdır.",
+    tip: "İdari yargı zirvesi = Danıştay."
+  },
+  {
+    id: "kp-38", cat: "kpss", topic: "Vatandaşlık", pattern: "Temel Haklar", level: "Kolay",
+    q: "Anayasa'ya göre temel hak ve özgürlüklerin niteliği ile ilgili hangisi doğrudur?",
+    options: ["Devredilebilir ve vazgeçilebilir", "Kişiye bağlı, devredilemez ve vazgeçilemez", "Yalnızca kanunla kaldırılabilir", "Yalnızca seçim dönemlerinde geçerlidir"], answer: 1,
+    explain: "Anayasa'ya göre herkes, kişiliğine bağlı, dokunulmaz, devredilmez ve vazgeçilmez temel hak ve özgürlüklere sahiptir.",
+    tip: "Temel haklar: dokunulmaz, devredilmez, vazgeçilmez."
+  },
+  {
+    id: "kp-39", cat: "kpss", topic: "Vatandaşlık", pattern: "Seçmen Yaşı", level: "Kolay",
+    q: "Türkiye'de milletvekili seçimlerinde oy kullanma yaşı kaçtır?",
+    options: ["16", "17", "18", "20"], answer: 2,
+    explain: "Anayasa'ya göre on sekiz yaşını dolduran her Türk vatandaşı seçme hakkına sahiptir. Milletvekili seçilme yaşı da on sekizdir.",
+    tip: "Seçme ve seçilme yaşı = 18."
+  },
+  {
+    id: "kp-40", cat: "kpss", topic: "Genel Kültür", pattern: "İlkler", level: "Kolay",
+    q: "Türkiye'nin ilk kadın savaş pilotu kimdir?",
+    options: ["Halide Edip Adıvar", "Afet İnan", "Mihri Müşfik", "Sabiha Gökçen"], answer: 3,
+    explain: "Sabiha Gökçen, Türkiye'nin ilk kadın savaş pilotudur. 1936'da askerî pilot lisansı almış ve dünyanın ilk kadın savaş pilotlarından biri olmuştur.",
+    tip: "İlk kadın savaş pilotu = Sabiha Gökçen."
   }
 );

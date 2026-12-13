@@ -124,5 +124,131 @@
     options: ["45", "50", "56", "60"], answer: 2,
     explain: "Haftalık sürüş süresi en fazla 56 saattir. İki ardışık haftada toplam sürüş süresi ise 90 saati geçemez.",
     tip: "Haftalık 56 saat • İki hafta toplam 90 saat."
+  },
+  {
+    id: "sr-19", cat: "src", topic: "Belgeler", pattern: "SRC Türleri", level: "Orta",
+    q: "Karayolunda ticari amaçla yolcu taşımacılığı yapacak sürücü hangi SRC belgesine sahip olmalıdır?",
+    options: ["SRC-1", "SRC-2", "SRC-3", "SRC-4"], answer: 2,
+    explain: "Ticari yolcu taşımacılığı için SRC-3 belgesi gerekir. SRC-1 uluslararası eşya, SRC-2 yurt içi eşya, SRC-4 ise tehlikeli madde taşımacılığı ile ilgilidir.",
+    tip: "Yolcu = SRC-3; tehlikeli madde = SRC-4."
+  },
+  {
+    id: "sr-20", cat: "src", topic: "Çalışma Süreleri", pattern: "Günlük Dinlenme", level: "Orta",
+    q: "AETR kapsamında günlük dinlenme süresi normalde kaç saattir?",
+    options: ["11", "9", "10", "12"], answer: 0,
+    explain: "AETR'ye göre günlük dinlenme süresi normalde 11 saattir. Belirli koşullarda haftada üç kez 9 saate düşürülebilir.",
+    tip: "Günlük dinlenme: 11 saat (indirimli 9)."
+  },
+  {
+    id: "sr-21", cat: "src", topic: "Çalışma Süreleri", pattern: "10 Saatlik Sürüş", level: "Zor",
+    q: "AETR'ye göre günlük sürüş süresi haftada en fazla kaç kez 10 saate çıkarılabilir?",
+    options: ["1", "4", "3", "2"], answer: 3,
+    explain: "Günlük sürüş süresi normalde 9 saattir; haftada en fazla iki kez 10 saate çıkarılabilir. İki haftalık toplam sürüş ise 90 saati geçemez.",
+    tip: "9 saat normal, 10 saat haftada 2 kez."
+  },
+  {
+    id: "sr-22", cat: "src", topic: "Takograf", pattern: "Sürücü Kartı", level: "Orta",
+    q: "Dijital takograf kullanan sürücü, sürücü kartını ne zaman takmalıdır?",
+    options: ["Yalnızca denetimlerde", "Sürüşe başlamadan önce", "Gün sonunda", "Yalnızca uzun yolda"], answer: 1,
+    explain: "Dijital takografta sürücü kartı, sürüşe başlamadan önce takılır ve kayıtların doğru tutulması sağlanır. Kart takılmadan yapılan sürüşler kayıt dışı kalır.",
+    tip: "Kart, kontak açılmadan önce takılır."
+  },
+  {
+    id: "sr-23", cat: "src", topic: "Takograf", pattern: "Denetim", level: "Kolay",
+    q: "Takograf kayıtları denetim sırasında istenirse sürücü ne yapmalıdır?",
+    options: ["Kayıtları gizlemeli", "Aracı terk etmeli", "Kayıtları ibraz etmeli", "Yeni kayıt oluşturmalı"], answer: 2,
+    explain: "Yetkili denetim elemanları istediğinde takograf kayıtları ve sürücü kartı ibraz edilmelidir. Kayıtları gizlemek veya değiştirmek yaptırıma yol açar.",
+    tip: "Denetimde kayıtlar eksiksiz gösterilir."
+  },
+  {
+    id: "sr-24", cat: "src", topic: "Yolcu Taşıma", pattern: "Ayakta Yolcu", level: "Kolay",
+    q: "Şehirler arası yolcu taşımacılığında ayakta yolcu taşınmasıyla ilgili hangisi doğrudur?",
+    options: ["Serbesttir", "Yasaktır", "Yalnızca gündüz serbesttir", "Yolcu isterse serbesttir"], answer: 1,
+    explain: "Şehirler arası yolcu taşımacılığında ayakta yolcu taşınması yasaktır. Her yolcu için oturma yeri bulunmalı ve kapasite aşılmamalıdır.",
+    tip: "Şehirler arası: ayakta yolcu yok."
+  },
+  {
+    id: "sr-25", cat: "src", topic: "Yolcu Güvenliği", pattern: "Emniyet Kemeri", level: "Kolay",
+    q: "Otobüs sürücüsü, yolcuların emniyet kemeri takması konusunda ne yapmalıdır?",
+    options: ["Karışmamalı", "Yalnızca ön koltuktakileri uyarmalı", "Kemer takmayı yasaklamalı", "Yolcuları kemer takmaları için uyarmalı"], answer: 3,
+    explain: "Sürücü, yolcuların emniyet kemeri takmasını sağlamak ve gerekli uyarıları yapmakla yükümlüdür. Kemer, kaza anında yaralanma riskini azaltır.",
+    tip: "Kemer uyarısı sürücünün görevidir."
+  },
+  {
+    id: "sr-26", cat: "src", topic: "Yolcu Taşıma", pattern: "Kapasite", level: "Kolay",
+    q: "Yolcu otobüsüne ruhsatta belirtilen kapasitenin üzerinde yolcu alınması durumunda ne olur?",
+    options: ["Araç daha verimli çalışır", "Yalnızca konfor azalır", "Güvenlik riski oluşur ve kural ihlali sayılır", "Sorun olmaz"], answer: 2,
+    explain: "Kapasite üstü yolcu almak, fren ve denge güvenliğini olumsuz etkiler; kural ihlalidir ve kaza riskini artırır.",
+    tip: "Kapasite = güvenlik sınırı."
+  },
+  {
+    id: "sr-27", cat: "src", topic: "Yük Taşıma", pattern: "Gabari", level: "Orta",
+    q: "Araç gabarisi ile ilgili hangisi doğrudur?",
+    options: ["Yük, aracın genişlik ve yükseklik sınırlarını aşmamalıdır", "Yük her zaman gabariyi aşabilir", "Gabari yalnızca otobüsler için geçerlidir", "Gabari hız sınırıdır"], answer: 0,
+    explain: "Gabari, aracın genişlik ve yükseklik sınırlarını ifade eder. Taşınan yük bu sınırları aşmamalı; aşması hâlinde özel işaretleme ve izin gerekir.",
+    tip: "Gabari = genişlik + yükseklik sınırı."
+  },
+  {
+    id: "sr-28", cat: "src", topic: "Yük Taşıma", pattern: "Yük Bağlama", level: "Kolay",
+    q: "Kamyonda taşınan yükün kaymaması için ne yapılmalıdır?",
+    options: ["Yük serbest bırakılmalı", "Yük uygun şekilde bağlanmalı ve dengeli yüklenmeli", "Yalnızca ön tarafa yüklenmeli", "Yük ıslatılmalı"], answer: 1,
+    explain: "Yük, kaymayacak ve devrilmeyecek biçimde bağlanmalı; ağırlık dengeli dağıtılmalıdır. Bağlanmamış yük, fren ve virajlarda tehlike oluşturur.",
+    tip: "Yük = bağla + dengele."
+  },
+  {
+    id: "sr-29", cat: "src", topic: "Araç Tekniği", pattern: "Hava Freni", level: "Orta",
+    q: "Hava frenli bir araçta fren hava basıncı yetersizse sürücü ne yapmalıdır?",
+    options: ["Yola devam etmeli", "Fren pedalına basmadan gitmeli", "El freniyle seyretmeli", "Aracı çalıştırmadan önce basıncın yeterli olmasını beklemeli"], answer: 3,
+    explain: "Hava basıncı yeterli değilse frenler tam olarak devreye girmez. Sürücü, basınç göstergesi uygun seviyeye gelmeden aracı hareket ettirmemelidir.",
+    tip: "Hava freni: basınç yeterli olmadan kalkış yok."
+  },
+  {
+    id: "sr-30", cat: "src", topic: "Güvenli Sürüş", pattern: "Uzun İniş", level: "Orta",
+    q: "Uzun ve dik bir inişte frenlerin ısınmasını önlemek için hangisi yapılmalıdır?",
+    options: ["Sürekli fren pedalına basılmalı", "Vites boşa alınmalı", "Motor freni veya retarder kullanılmalı", "Hız artırılmalı"], answer: 2,
+    explain: "Uzun inişlerde motor freni veya retarder kullanmak, balataların aşırı ısınmasını ve fren kaybını önler. Vites boşa almak kontrolü zayıflatır.",
+    tip: "İnişte motor freni/retarder; frene yüklenme."
+  },
+  {
+    id: "sr-31", cat: "src", topic: "Acil Durum", pattern: "Otobüs Yangını", level: "Kolay",
+    q: "Otobüste yangın çıktığında sürücünün öncelikli davranışı ne olmalıdır?",
+    options: ["Yolcuları güvenli biçimde tahliye etmeli", "Önce bagajı kontrol etmeli", "Hızlanarak servise gitmeli", "Yangını görmezden gelmeli"], answer: 0,
+    explain: "Yangında öncelik insan hayatıdır. Araç durdurulur, yolcular acil çıkışlardan hızla ve düzenli biçimde tahliye edilir; ardından itfaiyeye haber verilir.",
+    tip: "Yangında önce yolcu tahliyesi."
+  },
+  {
+    id: "sr-32", cat: "src", topic: "Acil Durum", pattern: "Acil Çıkışlar", level: "Kolay",
+    q: "Otobüslerde acil çıkış kapılarıyla ilgili hangisi doğrudur?",
+    options: ["Kilitli tutulmalı", "Yalnızca şoför tarafından açılmalı", "Kapatılıp koli konulmalı", "Her zaman açılabilir ve engelsiz durumda olmalı"], answer: 3,
+    explain: "Acil çıkışlar her an kullanılabilir olmalı; önüne eşya konulmamalı ve kilitlenmemelidir. Acil durumda yolcuların hızla tahliyesi buna bağlıdır.",
+    tip: "Acil çıkış: açık, engelsiz, kullanılabilir."
+  },
+  {
+    id: "sr-33", cat: "src", topic: "Kaza", pattern: "Kaza Yeri", level: "Orta",
+    q: "Yolcu otobüsünün karıştığı bir kazada sürücü öncelikle ne yapmalıdır?",
+    options: ["Aracı hemen terk etmeli", "Kaza yerinin güvenliğini sağlayıp 112'yi aramalı", "Yolculara para iadesi yapmalı", "Fotoğraf çekip beklemeli"], answer: 1,
+    explain: "Önce ikinci kaza riskini önlemek için kaza yeri güvenliği sağlanır (reflektör, dörtlü flaşör), ardından 112 aranır ve yaralılara ilk yardım yapılır.",
+    tip: "Kaza: güvenlik → 112 → ilk yardım."
+  },
+  {
+    id: "sr-34", cat: "src", topic: "Tehlikeli Madde", pattern: "ADR Güvenliği", level: "Kolay",
+    q: "Tehlikeli madde taşıyan araçta aşağıdakilerden hangisi yasaktır?",
+    options: ["Uygun ambalaj kullanmak", "Güvenlik ekipmanı bulundurmak", "Araçta sigara içmek ve açık ateşle yaklaşmak", "ADR kurallarına uymak"], answer: 2,
+    explain: "Tehlikeli maddelerin bulunduğu araçta sigara içmek, açık ateş ve kıvılcım oluşturabilecek davranışlar yasaktır. Bu davranışlar patlama ve yangın riskini artırır.",
+    tip: "ADR aracında ateş ve sigara yok."
+  },
+  {
+    id: "sr-35", cat: "src", topic: "Tehlikeli Madde", pattern: "Ambalaj", level: "Orta",
+    q: "Tehlikeli madde ambalajı hasar görmüşse sürücü ne yapmalıdır?",
+    options: ["Yükü yine de taşımalı", "Yükü taşımamalı ve durumu yetkililere bildirmeli", "Ambalajı bantla kapatıp devam etmeli", "Yükü başka araca aktarmalı"], answer: 1,
+    explain: "Hasarlı ambalaj, maddenin çevreye ve insanlara zarar verme riskini artırır. Yük taşınmaz; durum yetkililere bildirilir ve güvenli müdahale sağlanır.",
+    tip: "Hasarlı ambalaj = taşıma yok."
+  },
+  {
+    id: "sr-36", cat: "src", topic: "Yolcu Taşıma", pattern: "Bagaj Güvenliği", level: "Kolay",
+    q: "Yolcu otobüsünün bagajında eşyalar nasıl yerleştirilmelidir?",
+    options: ["Kaymayacak ve kapakların kapanmasını engellemeyecek şekilde yerleştirilmeli", "Gelişigüzel bırakılmalı", "Kapı önüne konulmalı", "Yalnızca koridora konulmalı"], answer: 0,
+    explain: "Bagajdaki eşyalar dengeli ve kaymayacak biçimde yerleştirilmeli; bagaj kapağının kapanmasını engellememelidir. Aksi hâlde seyir sırasında tehlike oluşur.",
+    tip: "Bagaj: dengeli, kaymayan, kapak kapanır."
   }
 );

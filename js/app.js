@@ -7,6 +7,7 @@
   var CAT_ALL = { id: "all", name: "Tümü", color: "#f5b23e", icon: "grid" };
   var CAT_LIST = [CAT_ALL].concat(CATS);
   var LETTERS = ["A", "B", "C", "D"];
+  var EXAM_WINDOW = DATA.meta.examWindow || "2022–2025";
   var STORE_KEY = "skp_v2_progress";
   var PREF_KEY = "skp_v2_pref";
 
@@ -302,7 +303,8 @@
     if (state.mode === "quick") label = "Hızlı Test";
     if (state.mode === "wrong") label = "Yanlış Tekrarı";
     el.progress.innerHTML =
-      '<div class="progress-top"><span><span class="cat-name">' + esc(label) + '</span> • <b>' + solved + ' / ' + total + '</b> Çözüldü</span></div>' +
+      '<div class="progress-top"><span><span class="cat-name">' + esc(label) + '</span> • <b>' + solved + ' / ' + total + '</b> Çözüldü</span>' +
+        '<span class="window-chip" title="Sorular ' + esc(EXAM_WINDOW) + ' sınav konularına göre hazırlanmıştır">' + esc(EXAM_WINDOW) + '</span></div>' +
       '<div class="bar-row"><div class="bar"><i style="width:' + pct + '%"></i></div><span class="pct">%' + pct + '</span></div>';
   }
 
@@ -341,6 +343,7 @@
         '<span class="tag cat-tag">' + esc(cat.name) + "</span>" +
         '<span class="tag topic">' + esc(q.topic) + "</span>" +
         '<span class="tag pattern">★ Sık Çıkan Kalıp: ' + esc(q.pattern) + "</span>" +
+        '<span class="tag yil" title="' + esc(EXAM_WINDOW) + ' sınav konularına göre hazırlanmış özgün soru">Son 4 Yıl</span>' +
       "</div>" +
       '<div class="qmeta"><span>Soru ' + (state.idx + 1) + " / " + state.deck.length + "</span>" +
         '<span class="level ' + lvl + '"><i class="dot"></i>' + esc(q.level || "Orta") + "</span></div>" +
