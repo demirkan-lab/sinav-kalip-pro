@@ -1,4 +1,4 @@
-var CACHE = "sinav-kalip-v2.0.3";
+﻿var CACHE = "sinav-kalip-v2.0.4";
 var ASSETS = [
   "./",
   "./index.html",

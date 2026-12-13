@@ -1,6 +1,7 @@
 {
   "name": "Sınav Kalıp Pro",
   "short_name": "Sınav Kalıp",
+  "id": "./",
   "description": "Ehliyet, YKS, KPSS ve SRC için sık çıkan soru kalıpları; açıklamalı çözümler, hızlı test ve yanlış tekrarı.",
   "lang": "tr",
   "dir": "ltr",
@@ -24,5 +25,13 @@
     { "src": "screenshots/01-ana-ekran.png", "sizes": "1080x1920", "type": "image/png", "form_factor": "narrow", "label": "Ana ekran: kategori seçimi ve soru çözümü" },
     { "src": "screenshots/02-aciklamali-cozum.png", "sizes": "1080x1920", "type": "image/png", "form_factor": "narrow", "label": "Açıklamalı çözüm ve Sınav Notu" },
     { "src": "screenshots/03-hizli-test.png", "sizes": "1080x1920", "type": "image/png", "form_factor": "narrow", "label": "10'lu Hızlı Test sonuç ekranı" }
-  ]
+  ],
+  "related_applications": [
+    {
+      "platform": "play",
+      "id": "com.sinavkalip.pro",
+      "url": "https://play.google.com/store/apps/details?id=com.sinavkalip.pro"
+    }
+  ],
+  "prefer_related_applications": false
 }
