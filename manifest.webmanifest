@@ -2,7 +2,7 @@
   "name": "Sınav Kalıp Pro",
   "short_name": "Sınav Kalıp",
   "id": "./",
-  "description": "Ehliyet, YKS, KPSS, SRC, Yabancı Dil, LGS ve Hijyen için sık çıkan soru kalıpları; açıklamalı çözümler, hızlı test ve yanlış tekrarı.",
+  "description": "Ehliyet, YKS, KPSS, SRC, Açık Öğretim (AÖL/AÖF), Yabancı Dil, İngilizce A1-A2, LGS ve Hijyen için sık çıkan soru kalıpları; açıklamalı çözümler, hızlı test ve yanlış tekrarı.",
   "lang": "tr",
   "dir": "ltr",
   "start_url": "./index.html",

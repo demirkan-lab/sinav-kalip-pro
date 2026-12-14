@@ -1,8 +1,8 @@
-﻿var CACHE = "sinav-kalip-v2.2.2";
+﻿var CACHE = "sinav-kalip-v2.3.0";
 var ASSETS = [
   "./",
   "./index.html",
-  "./css/style.css?v=2.2.2",
+  "./css/style.css?v=2.3.0",
   "./js/data.js",
   "./js/data/ehliyet.js",
   "./js/data/kpss.js",
@@ -11,6 +11,8 @@ var ASSETS = [
   "./js/data/yabanci.js",
   "./js/data/lgs.js",
   "./js/data/hijyen.js",
+  "./js/data/acikogretim.js",
+  "./js/data/ingilizce.js",
   "./js/app.js",
   "./manifest.webmanifest",
   "./privacy-policy.html",

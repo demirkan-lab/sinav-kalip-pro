@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Sınav Kalıp Pro — Ehliyet, KPSS, YKS, SRC, LGS, Hijyen</title>
-  <meta name="description" content="Ehliyet, YKS, KPSS, SRC, Yabancı Dil, LGS ve Hijyen sınavları için sık çıkan soru kalıpları. Açıklamalı sorular, hızlı test ve yanlış tekrarı.">
+  <title>Sınav Kalıp Pro — Ehliyet, KPSS, YKS, LGS, AÖL, AÖF</title>
+  <meta name="description" content="Ehliyet, YKS, KPSS, SRC, Açık Öğretim (AÖL/AÖF), Yabancı Dil, İngilizce A1-A2, LGS ve Hijyen sınavları için sık çıkan soru kalıpları. Açıklamalı sorular, hızlı test ve yanlış tekrarı.">
   <meta name="theme-color" content="#0a1220">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -12,7 +12,7 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icons/icon-180.png">
-  <link rel="stylesheet" href="css/style.css?v=2.2.2">
+  <link rel="stylesheet" href="css/style.css?v=2.3.0">
 </head>
 <body>
   <div class="ambient" aria-hidden="true"></div>
@@ -22,9 +22,9 @@
       <div class="brand">
         <div class="brand-row">
           <h1>Sınav Kalıp <span class="pro">Pro</span></h1>
-          <span class="ver" id="versionBadge">v2.2</span>
+          <span class="ver" id="versionBadge">v2.3</span>
         </div>
-        <p class="tagline">Sık Çıkan Kalıplar • 7 Sınav Tek Uygulamada</p>
+        <p class="tagline">Sık Çıkan Kalıplar • 9 Sınav Tek Uygulamada</p>
       </div>
       <div class="score-pill" id="scorePill" aria-live="polite">
         <span class="ok"><b>0</b> Doğru</span>
@@ -48,7 +48,7 @@
 
     <footer class="foot">
       <p id="disclaimer">Bu uygulama bağımsız bir hazırlık aracıdır, resmi kurumlarla bağlantısı yoktur.</p>
-      <p class="foot-meta"><span id="poolInfo">232 soru</span> · 7 sınav · 2022–2025 konuları · Güncelleme: <span id="updatedInfo">Aralık 2026</span> · Özgün sorular · <a href="privacy-policy.html">Gizlilik</a></p>
+      <p class="foot-meta"><span id="poolInfo">312 soru</span> · 9 sınav · 2022–2025 konuları · Güncelleme: <span id="updatedInfo">Aralık 2026</span> · Özgün sorular · <a href="privacy-policy.html">Gizlilik</a></p>
     </footer>
   </div>
 
@@ -75,7 +75,9 @@
   <script src="js/data/yabanci.js"></script>
   <script src="js/data/lgs.js"></script>
   <script src="js/data/hijyen.js"></script>
-  <script src="js/app.js?v=2.2.2"></script>
+  <script src="js/data/acikogretim.js"></script>
+  <script src="js/data/ingilizce.js"></script>
+  <script src="js/app.js?v=2.3.0"></script>
   <script>
     if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
       window.addEventListener("load", function () {
