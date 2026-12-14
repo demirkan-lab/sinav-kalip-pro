@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0a1424">
+  <title>Sınav Kalıp Pro — Telefonda Dene</title>
+  <style>
+    :root {
+      --bg: #060c16;
+      --card: #0f1b2e;
+      --line: rgba(255, 255, 255, 0.09);
+      --gold: #f5b23e;
+      --gold-2: #ffd166;
+      --text: #eaf1ff;
+      --muted: #8ea6c8;
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 28px 18px 40px;
+      background:
+        radial-gradient(560px 360px at 88% -8%, rgba(245, 178, 62, 0.14), transparent 62%),
+        radial-gradient(520px 420px at 4% 108%, rgba(59, 130, 246, 0.16), transparent 60%),
+        var(--bg);
+      color: var(--text);
+      font-family: "Segoe UI", Inter, system-ui, -apple-system, sans-serif;
+    }
+    .wrap { max-width: 520px; margin: 0 auto; }
+    .logo {
+      width: 74px; height: 74px; border-radius: 20px; display: block;
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.45);
+    }
+    h1 { margin: 18px 0 6px; font-size: 27px; letter-spacing: -0.6px; }
+    h1 span { color: var(--gold); }
+    .sub { margin: 0 0 26px; color: var(--muted); font-size: 14px; line-height: 1.55; }
+    .btn {
+      display: flex; align-items: center; justify-content: center; gap: 10px;
+      width: 100%; padding: 17px 20px; border-radius: 16px;
+      background: linear-gradient(180deg, #ffd166, #eda21f);
+      color: #241703; font-weight: 800; font-size: 16px; text-decoration: none;
+      box-shadow: 0 14px 30px rgba(245, 178, 62, 0.28);
+    }
+    .btn:active { transform: translateY(1px); }
+    .btn small { display: block; font-weight: 600; font-size: 11px; opacity: 0.75; }
+    .alt {
+      display: block; text-align: center; margin-top: 12px; padding: 13px;
+      border: 1px solid var(--line); border-radius: 14px;
+      color: #cfe0ff; text-decoration: none; font-size: 13px; font-weight: 700;
+      background: rgba(255, 255, 255, 0.03);
+    }
+    .card {
+      margin-top: 26px; padding: 18px 18px 6px; border-radius: 18px;
+      background: var(--card); border: 1px solid var(--line);
+    }
+    .card h2 { margin: 0 0 14px; font-size: 15px; letter-spacing: 0.2px; }
+    ol { margin: 0; padding: 0 0 0 20px; }
+    li { margin: 0 0 14px; color: #c7d6ee; font-size: 13.5px; line-height: 1.55; }
+    li b { color: #fff; }
+    .note {
+      margin-top: 18px; padding: 14px 16px; border-radius: 14px;
+      background: rgba(245, 178, 62, 0.08); border: 1px solid rgba(245, 178, 62, 0.22);
+      color: #f0d9a8; font-size: 12.5px; line-height: 1.6;
+    }
+    .meta { margin-top: 22px; text-align: center; color: #5f7698; font-size: 11px; line-height: 1.7; }
+    .meta a { color: #7f9bc4; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <img class="logo" src="../icons/icon-192.png" alt="Sınav Kalıp Pro">
+    <h1>Sınav Kalıp <span>Pro</span></h1>
+    <p class="sub">312 özgün soru · 9 sınav · açıklamalı çözümler<br>Telefonda denemek için iki yol var.</p>
+
+    <a class="btn" href="sinav-kalip-pro.apk" download>
+      <span>⬇ Telefona kur (APK)<small>Android · 1,2 MB · sürüm 2.0.0</small></span>
+    </a>
+    <a class="alt" href="../index.html">Kurulum yapmadan tarayıcıda aç →</a>
+
+    <div class="card">
+      <h2>APK nasıl kurulur?</h2>
+      <ol>
+        <li><b>İndir</b> düğmesine dokun. Dosya “İndirilenler”e kaydedilir.</li>
+        <li>İndirme bitince bildirime veya <b>İndirilenler</b> klasörüne dokun.</li>
+        <li>“<b>Bu tür dosyalara izin ver</b>” / “<b>Yine de yükle</b>” uyarısını onayla.</li>
+        <li>Kurulum bitince <b>Sınav Kalıp Pro</b> simgesine dokun.</li>
+      </ol>
+    </div>
+
+    <div class="note">
+      <b>iPhone’da:</b> APK kurulamaz. Safari ile siteyi aç, <b>Paylaş → Ana Ekrana Ekle</b> yaparak uygulama gibi kullanabilirsin.
+    </div>
+
+    <p class="meta">
+      İlk açılışta internet gerekir; sonrasında sorular çevrimdışı da çalışır.<br>
+      <a href="../privacy-policy.html">Gizlilik Politikası</a>
+    </p>
+  </div>
+</body>
+</html>
